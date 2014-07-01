@@ -1,6 +1,6 @@
 # Simple Room
 
-<img src="http://www.janwalter.org/assets/simple_room.png" alt="Simple room" width="964"
+<img src="https://www.janwalter.org/assets/simple_room.png" alt="Simple room" width="964"
 class="img-thumbnail"/>
 
 The first and probably simplest scene for a __global illumination
