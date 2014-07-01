@@ -1,6 +1,6 @@
 # Cafe Scene
 
-<img src="http://www.janwalter.org/assets/cafe_scene.png" alt="Simple room" width="964"
+<img src="https://www.janwalter.org/assets/cafe_scene.png" alt="Simple room" width="964"
 class="img-thumbnail"/>
 
 Chapter 2 of the __Rendering with Radiance__ [book][book] introduces
@@ -65,7 +65,7 @@ questions.
   option parameters for this scene (as seen below):
 
 <p class="text-center"><img
-src="http://www.janwalter.org/assets/cafe_scene_arnold_lights2.png" alt="Simple room"
+src="https://www.janwalter.org/assets/cafe_scene_arnold_lights2.png" alt="Simple room"
 width="500" align="middle" class="img-thumbnail"/></p>
 
 * __Is there a way to separate the light emitters from their shape?__
