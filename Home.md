@@ -4,3 +4,4 @@
 4. [[Conference Room|conference-room]]
 5. [[Bathroom|bathroom]]
 6. [[Theater|theater]]
+7. [[Cruiser|cruiser]]
