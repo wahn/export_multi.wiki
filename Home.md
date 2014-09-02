@@ -5,3 +5,4 @@
 5. [[Bathroom|bathroom]]
 6. [[Theater|theater]]
 7. [[Cruiser|cruiser]]
+8. [[Inventure Museum|invplace]]
