@@ -6,3 +6,4 @@
 6. [[Theater|theater]]
 7. [[Cruiser|cruiser]]
 8. [[Inventure Museum|invplace]]
+9. [[Salle de bain|salle-de-bain]]
