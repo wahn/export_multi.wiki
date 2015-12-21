@@ -10,3 +10,7 @@
 10. [[Natural History Museum|natural-history-museum]]
 11. [[Bedroom|bedroom]]
 12. [[Hallway|hallway]]
+13. [[Neon and Chrome|neon_and_chrome]]
+14. [[Subway|subway]]
+15. [[Classroom|classroom]]
+16. [[Pavillion|pavillion]]
