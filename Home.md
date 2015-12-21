@@ -9,3 +9,4 @@
 9. [[Salle de bain|salle-de-bain]]
 10. [[Natural History Museum|natural-history-museum]]
 11. [[Bedroom|bedroom]]
+12. [[Hallway|hallway]]
